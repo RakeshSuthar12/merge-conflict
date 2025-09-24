@@ -1,2 +1,6 @@
-hii
+ hii
+<<<<<<< HEAD
 bye1
+=======
+hello
+>>>>>>> feature-1a
