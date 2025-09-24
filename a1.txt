@@ -1,2 +1,6 @@
-hii
+ hii
+<<<<<<< HEAD
 hello
+=======
+bye
+>>>>>>> feature-2
